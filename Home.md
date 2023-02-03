@@ -52,11 +52,11 @@
 + **Syntax:** `remove [map] %string% %-boolean%`
 + **Example:** `remove map named "bob"`
 
-**Subject to change (SkBee blockface type is being used here.)**
+## **Subject to change (SkBee blockface type is being used here.)**
 ### **Render map**
 + **Syntax:** `render map [named] %string% at %location% facing %blockface%`
 + **Example:** `render map named "bob" at target block's location facing NORTH`
-**Subject to change (SkBee blockface type is being used here.)**
+## **Subject to change (SkBee blockface type is being used here.)**
 
 ### **Remove map**
 + **Syntax:** `save [the] map [named|with name] %string%`
